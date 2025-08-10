@@ -1,0 +1,6 @@
+Add or Change 'reference.png' image to the root folder of DIP_PROJECT
+
+To run this python CLI project, use following command:-
+pip install requirements.txt
+
+This project requires Numpy and OpenCV modules.
